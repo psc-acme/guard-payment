@@ -1,0 +1,40 @@
+{
+    "name": "psc-acme/guard-payment",
+    "description": "Package guard-payment for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\GuardPayment\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "doctrine/doctrine-bundle": "^2.13",
+        "nesbot/carbon": "^2.72",
+        "symfony/serializer": "^7.0",
+        "aws/aws-sdk-php": "^3.332",
+        "psr/container": "^2.0",
+        "symfony/messenger": "^7.0"
+    },
+    "require-dev": {
+        "behat/behat": "^3.14"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
